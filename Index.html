@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Происхождение имени Дарья</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+            color: #fff;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            padding: 30px 0;
+            margin-bottom: 30px;
+        }
+        
+        h1 {
+            font-size: 3rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            margin-bottom: 10px;
+        }
+        
+        h2 {
+            font-size: 2rem;
+            margin: 20px 0;
+            color: #e0c3fc;
+        }
+        
+        h3 {
+            font-size: 1.5rem;
+            margin: 15px 0;
+            color: #cbb6ff;
+        }
+        
+        p {
+            line-height: 1.6;
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+        }
+        
+        .nav {
+            display: flex;
+            justify-content: center;
+            margin: 30px 0;
+            flex-wrap: wrap;
+        }
+        
+        .nav-btn {
+            background: rgba(255, 255, 255, 0.2);
+            border: none;
+            border-radius: 30px;
+            padding: 12px 25px;
+            margin: 10px;
+            color: white;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        .nav-btn:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: translateY(-3px);
+        }
+        
+        .nav-btn.active {
+            background: rgba(255, 255, 255, 0.4);
+            font-weight: bold;
+        }
+        
+        .content {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            backdrop-filter: blur(10px);
+        }
+        
+        .page {
+            display: none;
+            animation: fadeIn 0.5s ease;
+        }
+        
+        .page.active {
+            display: block;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        .highlight {
+            color: #ffccff;
+            font-weight: bold;
+        }
+        
+        .name-card {
+            text-align: center;
+            background: rgba(107, 82, 164, 0.5);
+            border-radius: 15px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        
+        .name-card h2 {
+            font-size: 2.5rem;
+            color: #ffccff;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.2rem;
+            }
+            
+            h2 {
+                font-size: 1.8rem;
+            }
+            
+            .content {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Тайна имени Дарья</h1>
+            <p>Исследуйте происхождение и значение этого прекрасного имени</p>
+        </header>
+        
+        <div class="nav">
+            <button class="nav-btn active" onclick="showPage(1)">Происхождение</button>
+            <button class="nav-btn" onclick="showPage(2)">Значение</button>
+            <button class="nav-btn" onclick="showPage(3)">Известные Дарьи</button>
+        </div>
+        
+        <div class="content">
+            <!-- Страница 1: Происхождение -->
+            <div id="page1" class="page active">
+                <div class="name-card">
+                    <h2>Дарья</h2>
+                    <p>Женское имя персидского происхождения</p>
+                </div>
+                
+                <h2>Историческое происхождение</h2>
+                <p>Имя <span class="highlight">Дарья</span> имеет древние корни и происходит из персидского языка. Это женская форма имени <span class="highlight">Дарий</span>, которое носили несколько царей Персидской империи.</p>
+                
+                <p>В древнеперсидском языке имя <span class="highlight">Дāрайавауš</span> (Dārayavauš) состояло из двух частей: <span class="highlight">"дара"</span> - означающее "владеющий" или "держащий", и <span class="highlight">"вауш"</span> - означающее "добро" или "благо". Таким образом, имя можно перевести как "владеющий благом" или "благодетель".</p>
+                
+                <h3>Распространение в России</h3>
+                <p>На Руси имя Дарья появилось после принятия христианства и стало довольно популярным в народной среде. Особую известность приобрела святая Дарья Римская, которая почитается как мученица.</p>
+                
+                <p>В XIX веке имя Дарья было преимущественно крестьянским, но в XX веке оно стало популярным среди всех слоев населения и остается востребованным до сегодняшнего дня.</p>
+            </div>
+            
+            <!-- Страница 2: Значение -->
+            <div id="page2" class="page">
+                <h2>Значение имени Дарья</h2>
+                <p>Имя Дарья несет в себе глубокое символическое значение и влияет на характер своей обладательницы.</p>
+                
+                <h3>Буквенная интерпретация</h3>
+                <p>Каждая буква имени несет особую энергетику:</p>
+                <p><span class="highlight">Д</span> - размышление, готовность помочь, иногда капризность</p>
+                <p><span class="highlight">А</span> - символ начала, стремление к духовному и физическому комфорту</p>
+                <p><span class="highlight">Р</span> - самоуверенность, стремление действовать, храбрость</p>
+                <p><span class="highlight">Ь</span> - способность к классификации, разделению, раскладыванию по полочкам</p>
+                <p><span class="highlight">Я</span> - чувство собственного достоинства, желание добиться уважения</p>
+                
+                <h3>Черты характера</h3>
+                <p>Дарьи обычно обладают сильным характером, они решительны и настойчивы. С детства проявляют лидерские качества и стремление к независимости.</p>
+                
+                <p>Положительные качества: общительность, энтузиазм, оптимизм, творческие способности, преданность.</p>
+                
+                <p>Сложные стороны: импульсивность, упрямство, склонность к резким перепадам настроения.</p>
+                
+                <h3>Совместимость</h3>
+                <p>Наибольшая совместимость в отношениях у Дарьи с мужчинами по имени Александр, Антон, Иван, Юрий, Алексей и Евгений.</p>
+            </div>
+            
+            <!-- Страница 3: Известные Дарьи -->
+            <div id="page3" class="page">
+                <h2>Известные носительницы имени Дарья</h2>
+                <p>История знает множество выдающихся женщин с именем Дарья, оставивших след в различных областях.</p>
+                
+                <h3>Исторические личности</h3>
+                <p><span class="highlight">Дарья Салтыкова</span> ("Салтычиха") - печально известная помещица, осужденная за жестокое обращение с крепостными.</p>
+                
+                <p><span class="highlight">Дарья Михайловна Леонова</span> - известная русская оперная певица XIX века, солистка Мариинского театра.</p>
+                
+                <h3>Современные известные Дарьи</h3>
+                <p><span class="highlight">Дарья Донцова</span> - популярная российская писательница, автор иронических детективов.</p>
+                
+                <p><span class="highlight">Дарья Мороз</span> - российская актриса театра и кино, заслуженная артистка России.</p>
+                
+                <p><span class="highlight">Дарья Клюкина</span> - российская певица, более известная под псевдонимом Нюша.</p>
+                
+                <p><span class="highlight">Дарья Касаткина</span> - известная российская теннисистка, победительница турниров WTA.</p>
+                
+                <h3>Святые покровительницы</h3>
+                <p><span class="highlight">Святая Дарья Римская</span> - раннехристианская мученица, пострадавшая за веру в III веке вместе со своим супругом Хрисанфом. День памяти - 1 апреля.</p>
+            </div>
+        </div>
+        
+        <footer>
+            <p>© 2023 Сайт о происхождении имени Дарья. Все права защищены.</p>
+        </footer>
+    </div>
+
+    <script>
+        function showPage(pageNumber) {
+            // Скрыть все страницы
+            document.querySelectorAll('.page').forEach(page => {
+                page.classList.remove('active');
+            });
+            
+            // Показать выбранную страницу
+            document.getElementById('page' + pageNumber).classList.add('active');
+            
+            // Обновить активную кнопку навигации
+            document.querySelectorAll('.nav-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            
+            document.querySelectorAll('.nav-btn')[pageNumber - 1].classList.add('active');
+        }
+    </script>
+</body>
+</html>
